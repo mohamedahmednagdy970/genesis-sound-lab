@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10131d">
+  <meta name="description" content="Create 16-bit inspired music in Genesis Sound Lab.">
+  <title>Genesis Sound Lab</title>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark">16</div><div><div class="brand-name">GENESIS SOUND LAB</div><div class="brand-sub">16-BIT MUSIC WORKSTATION</div></div></div>
+      <div class="chip">YM2612 <span>+</span> PSG</div>
+    </header>
+    <main>
+      <section class="hero">
+        <div><div class="eyebrow">MEGA DRIVE / GENESIS INSPIRED</div><h1>Make some<br><span>16-bit noise.</span></h1><p>Build a loop, shape the groove, and export a VGM file.</p></div>
+        <div class="hero-art" aria-hidden="true"><div class="disc"></div><div class="wave wave-a"></div><div class="wave wave-b"></div><div class="hero-label">SOUND<br>ON</div></div>
+      </section>
+      <section class="transport panel">
+        <div class="transport-actions">
+          <button id="playBtn" class="primary"><span>▶</span> PLAY</button>
+          <button id="stopBtn" class="secondary">■ STOP</button>
+          <button id="exportBtn" class="export">↓ EXPORT VGM</button>
+        </div>
+        <div class="tempo-control"><label for="tempo">TEMPO</label><input id="tempo" type="range" min="70" max="180" value="120"><output id="tempoValue">120 BPM</output></div>
+      </section>
+      <section class="sequencer panel">
+        <div class="section-head"><div><div class="eyebrow">STEP SEQUENCER</div><h2>Pattern 01 <span class="live-dot"></span></h2></div><div class="step-count">16 STEPS</div></div>
+        <div class="grid-wrap"><div class="grid-labels"><div class="track-label lead">FM LEAD</div><div class="track-label bass">FM BASS</div><div class="track-label psg">PSG SQUARE</div></div><div id="sequencer" class="sequencer-grid" aria-label="16 step music sequencer"></div></div>
+        <div class="legend"><span><i class="legend-lead"></i> FM lead</span><span><i class="legend-bass"></i> FM bass</span><span><i class="legend-psg"></i> PSG square</span><span class="hint">Tap cells to toggle notes</span></div>
+      </section>
+      <section class="bottom-grid">
+        <div class="panel info-panel"><div class="eyebrow">SOUND ENGINE</div><h3>Three classic voices.</h3><p><b>FM Lead</b> — bright, melodic tones inspired by the Genesis FM chip.</p><p><b>FM Bass</b> — a lower synth voice for the groove.</p><p><b>PSG Square</b> — punchy 8-bit style tones.</p></div>
+        <div class="panel info-panel export-panel"><div class="eyebrow">YOUR TRACK</div><h3>Ready for export.</h3><p>VGM stores chip register writes and timing. Use a VGM-compatible player or emulator to listen outside this app.</p><div id="status" role="status">Ready. Add notes and press play.</div></div>
+      </section>
+    </main>
+    <footer>GENESIS SOUND LAB <span>•</span> MADE FOR THE LOVE OF 16-BIT SOUND</footer>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
